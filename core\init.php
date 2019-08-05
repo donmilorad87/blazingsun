@@ -12,4 +12,4 @@ require_once(__DIR__ .'/classes/'.$arr[$j]);
 	}
 require_once(__DIR__ .'/config/configs.php');
 sss
-sss
+ssss
