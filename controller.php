@@ -11,7 +11,7 @@ $object;
 $ges=0;
 
 
-for ($i = 0; $i < 12; $i++) {
+for ($i = 0; $i < 12; $i++) {s
 	shuffle($arr2);
 	$miler = $arr2[5];
 	unset($arr2[5]);
