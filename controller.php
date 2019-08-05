@@ -368,7 +368,7 @@ else {
 							'info' => 'Nema parametara'
 							];
 	echo json_encode($niz);
-}s
+}
 
 function sendMail($korisnik,$hash,$mail,$naslov,$uslov){
 	
