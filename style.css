@@ -3,11 +3,11 @@ div { box-sizing: border-box; float: left;}
 .commField{
 border:2px solid green;
 width:100%; 
-background:red;
+
 }
 #loadingCanvas{display:none;    height: 85px;}
 .assideRLogOut{ 
-	background:red;
+
 text-align: center;
 border: 2px solid black;
 width: 50%;
