@@ -8,5 +8,5 @@ define('DBPort', 3306);
 define('DBName', 'u242412708_kerre');
 define('DBUser', 'u242412708_likee');
 define('DBPassword', 'QhmLYYTe9AgB');
-s
+
 ?>
