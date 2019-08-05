@@ -20,7 +20,7 @@ for ($i = 0; $i < 12; $i++) {
 array_push($arr3,$miler);
 	
 }
-kurcina22sseeee
+k
 
 
 $pieces = explode("|,", $index);
