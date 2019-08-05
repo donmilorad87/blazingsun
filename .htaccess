@@ -4,17 +4,13 @@ RewriteCond %{HTTPS} off
 # First rewrite to HTTPS:
 # Don't put www. here. If it is already there it will be included, if not
 # the subsequent rule will catch it.
-RewriteRule .* https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteRule .* https://%{HTTP_HOST}%{REQUEST_URI} [L,R]
 
 
 <IfModule mod_rewrite.c>
 Header always set Access-Control-Allow-Origin "*"
 </IfModule>
-<IfModule mod_headers.c> 	
-Header set Cache-Control "no-cache, no-store, must-revalidate" 	
-Header set Pragma "no-cache" 	
-Header set Expires 0 
-</IfModule> 
+
 
 # DO NOT REMOVE THIS LINE AND THE LINES BELOW ERRORPAGEID:ZaDySe
 ErrorDocument 404 /404.html
