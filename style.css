@@ -6,7 +6,7 @@ width:100%;
 
 }
 #loadingCanvas{display:none;    height: 85px;}
-.assideRLogOut{
+.assideRLogOut{ 
 	background:red;
 text-align: center;
 border: 2px solid black;
