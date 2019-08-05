@@ -1,5 +1,6 @@
 :root {
         --b: rgba(227, 25, 25,0.2);
+		z: 1px solid rgba(227, 25, 25,0.2);
     }
 body { box-sizing: border-box; float: left;}
 div { box-sizing: border-box; float: left;}
