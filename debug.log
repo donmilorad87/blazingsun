@@ -1,0 +1,6 @@
+[0805/222431.141:ERROR:process_reader_win.cc(123)] NtOpenThread: {Access Denied} A process has requested access to an object, but has not been granted those access rights. (0xc0000022)
+[0805/222431.141:ERROR:exception_snapshot_win.cc(98)] thread ID 9032 not found in process
+[0805/222710.526:ERROR:process_reader_win.cc(123)] NtOpenThread: {Access Denied} A process has requested access to an object, but has not been granted those access rights. (0xc0000022)
+[0805/222710.529:ERROR:exception_snapshot_win.cc(98)] thread ID 18064 not found in process
+[0805/223054.123:ERROR:process_reader_win.cc(123)] NtOpenThread: {Access Denied} A process has requested access to an object, but has not been granted those access rights. (0xc0000022)
+[0805/223054.123:ERROR:exception_snapshot_win.cc(98)] thread ID 14524 not found in process
