@@ -1,7 +1,7 @@
 body { box-sizing: border-box; float: left;}
 div { box-sizing: border-box; float: left;}
 .commField{
-border:2px solid green;
+border:1px solid black;
 width:100%; 
 
 }
@@ -9,7 +9,7 @@ width:100%;
 .assideRLogOut{ 
 
 text-align: center;
-border: 2px solid black;
+border: 1px solid black;
 width: 50%;
 margin-bottom: 1%;
 padding: 8px;
@@ -24,7 +24,7 @@ padding: 8px;
 .communicationImg{width: 60px;
 
     margin: 8px auto; display:none;    background: green;}
-#communicationImgDiv{    margin-top:0.5em;  border: 2px solid black;
+#communicationImgDiv{    margin-top:0.5em;  border: 1px solid black;
     max-height: 90px;
     margin-left: 25%;
     width: 50%;
@@ -42,7 +42,7 @@ padding: 8px;
 
 }
 .header {
-    border: 2px solid black;
+    border: 1px solid black;
 
     margin-left: 1vw;
     
@@ -55,7 +55,7 @@ padding: 8px;
 .center {
     
     width: 56%;
-    border: 2px solid black;
+    border: 1px solid black;
     padding: 1%;
     display: table;
 
@@ -66,7 +66,7 @@ padding: 8px;
 .footer {
     text-align: center;
     width: 96vw;
-    border: 2px solid black;
+    border: 1px solid black;
 
     margin-left: 1vw;
     margin-top: 1vh;
@@ -85,13 +85,13 @@ padding: 8px;
 
 .logo{
 float: left;
-    border: 2px solid black;
+    border: 1px solid black;
     margin: 0.5em;
     padding: 0.5em;
 }
 .menuItem{
 float: left;
-    border: 2px solid black;
+    border: 1px solid black;
     margin: 0.5em;
     padding: 0.5em;
 }
@@ -99,9 +99,9 @@ float: left;
     margin: 0;
     font-size: 1.5em;}
 label{width:100%; text-align:left;}
-.loginDiv:first-child{text-align:center; float:left;border:2px solid black;width:48%; margin-right:2%;margin-bottom:1%; padding:8px;}
+.loginDiv:first-child{text-align:center; float:left;border:1px solid black;width:48%; margin-right:2%;margin-bottom:1%; padding:8px;}
 .regDivContUpper{width:100%;float:left;}
-#loginDivCont{    border: 2px solid black;
+#loginDivCont{    border: 1px solid black;
     padding: 1em;
     width: 100%;
     margin-right: 0; display:none;}
@@ -110,7 +110,7 @@ label{width:100%; text-align:left;}
 .regDivContBottom{width:100%;float:left}
 .regDiv{   text-align: center;
     
-    border: 2px solid black;
+    border: 1px solid black;
     width: 50%;
     margin-bottom:1%; padding:8px;}
 .obavezno{color:red; font-size:18px; font-weight:900;}
@@ -121,7 +121,7 @@ label{float:left;}
 .pure-form{ margin-bottom:1%; width:50%; float:left; height:30px; overflow:hidden;}
 .pure-form fieldset{ border:0; border-color:black;}
 
-.pure-form fieldset legend{    border: 2px solid black;
+.pure-form fieldset legend{    border: 1px solid black;
     padding: 4px 16px;}
 .pure-form:first-child{width:48%; margin-right:2%;}
 
@@ -133,7 +133,7 @@ label{float:left;}
 .right{ 
   
     width: 49.5%;}	
-.inner{    border: 2px solid black;
+.inner{    border: 1px solid black;
 
     
 	margin-bottom:1%;
@@ -204,14 +204,14 @@ label{float:left;}
     text-transform: uppercase;
     font-size: 2em;
     font-weight: 900;
-    border: 2px solid black;
+    border: 1px solid black;
     margin-bottom: 1%;
     padding: 2%;
 	width: -webkit-fill-available;width:100%;}
 	.numbersContainer{
 		
      width: 100%;
-    border-bottom: 2px solid black;
+    border-bottom: 1px solid black;
     height: auto;
     
 	  min-height: 100px;
