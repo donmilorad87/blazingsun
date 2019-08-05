@@ -21,7 +21,7 @@ array_push($arr3,$miler);
 	
 }
 
-s
+
 
 $pieces = explode("|,", $index);
 
