@@ -221,14 +221,14 @@ console.log(this._iy1);
 			xsym.setAttribute("class", "xsym");
 			xsym.setAttribute("id", "xsym");
 			xsym.setAttribute("onclick", "bingo.instance.izbrisiTiket(this)");
-			xsym.innerHTML = '☓';
+			xsym.innerHTML = 'â˜“';
 			xsym.style.pointerEvents='none';
 			
 		let esym = document.createElement("span");
 			esym.setAttribute("class", "esym");
 			esym.setAttribute("id", "esym");
 			esym.setAttribute("onclick", "bingo.instance.editujTiket(this)");
-			esym.innerHTML = '✎';
+			esym.innerHTML = 'âœŽ';
 			esym.style.pointerEvents='none';		
 		
 		
@@ -350,11 +350,11 @@ var rand = rande;
 		
 			
 				}
-			novaIgra.innerHTML = '<div style="width:100%; float:left; height:84px; line-height:84px;"> Izvlačenje broj: <span class="circle" style="background:green; float:right;">' + (i+1) + '</span></div>';
+			novaIgra.innerHTML = '<div style="width:100%; float:left; height:84px; line-height:84px;"> Izvlacenje broj: <span class="circle" style="background:green; float:right;">' + (i+1) + '</span></div>';
 	
 		let novaIgra2 = document.getElementById("mainButton");
 
-			novaIgra2.innerHTML += '<div style="width:100%; float:left; height:84px; line-height:84px;"> Izvučen broj: <span class="circle" style="float:right;">' + rand[i] +'</span></div>';
+			novaIgra2.innerHTML += '<div style="width:100%; float:left; height:84px; line-height:84px;"> Izvucen broj: <span class="circle" style="float:right;">' + rand[i] +'</span></div>';
 	
 
 
@@ -534,7 +534,7 @@ var xsym = document.getElementsByClassName("xsym");
 		if(this._iy1 == 5){
 				 (function IIFE(){	
 			let button = document.getElementById("mainButton");
-				button.innerHTML='Započni izvlačenje';
+				button.innerHTML='Zapocni izvlacenje';
 				button.setAttribute("onclick", "bingo.instance.odigraj()");
 				button.style.pointerEvents='all';
 			
@@ -589,7 +589,7 @@ napisiSistemKvota() {
 			
 		let naslov = document.createElement("h1");
 			naslov.setAttribute("class", "info");	
-			naslov.innerHTML='Sistem izračunavanja kvota:';
+			naslov.innerHTML='Sistem izracunavanja kvota:';
 			aside.appendChild(naslov)
 			
 		let olista = document.createElement("ul");
@@ -1088,7 +1088,7 @@ napraviGlavniSablon(){
 napuniFooter(){
 	  	let footer = document.getElementById('footer');	
 	let footerContent= document.createElement('p');
-		footerContent.innerHTML='Blazing Sun 2019. Sva prava zadržana.';
+		footerContent.innerHTML='Blazing Sun 2019. Sva prava zadrzana.';
 
 	footer.appendChild(footerContent);
   }
@@ -1198,7 +1198,7 @@ napraviLogSablon(){
 			fieldset.appendChild(inputH);	
 		let labelK = document.createElement("label");
 			labelK.setAttribute('for','usernameLog');
-			labelK.innerHTML='Korisničko ime: <span class="obavezno">*</span>';
+			labelK.innerHTML='Korisnicko ime: <span class="obavezno">*</span>';
 			fieldset.appendChild(labelK);
 		let inputU = document.createElement("input");
 			inputU.setAttribute('type','text');
@@ -1261,7 +1261,7 @@ napraviRegSablon(){
 			fieldset.appendChild(inputH);
 		let labelK = document.createElement("label");
 			labelK.setAttribute('for','usernameReg');
-			labelK.innerHTML='Korisničko ime: <span class="obavezno">*</span>';
+			labelK.innerHTML='Korisnicko ime: <span class="obavezno">*</span>';
 			fieldset.appendChild(labelK);
 		let inputU = document.createElement("input");
 			inputU.setAttribute('type','text');
