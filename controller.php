@@ -15,13 +15,13 @@ for ($i = 0; $i < 12; $i++) {
 	shuffle($arr2);
 	$miler = $arr2[5];
 	unset($arr2[5]);
-
+	
 
 array_push($arr3,$miler);
 	
 }
 
-
+s
 
 $pieces = explode("|,", $index);
 
@@ -74,7 +74,7 @@ $arr5 =[
 'brojevi' =>json_encode($arr3),
 'izvestaj' =>json_encode($arr4),
 'parametar' => 'dvanaestRandomBrojeva',
-'info' => 'Dvanaest slucajno odabranih brojeva i rezultati vasih odabranih kombinacija.'
+'info' => 'Dvanaest slucajno odabranih brojeva i rezultati vaSih odabranih kombinacija.'
 
 ];
 
@@ -197,7 +197,7 @@ $kee= $DB->single("SELECT COUNT(1) FROM korisnik WHERE email=? ",array($_POST['e
 	
 	$niz=[
 		'parametar' => 'aktivacijaPoslata',
-		'info' => 'Uspesno ste zapoceli proces registracije! Aktivacioni email vam je poslat na odabranu email adresu. Aktivirajte nalog ukoliko zelite da zavrsite registraciju.'
+		'info' => 'UspeSno ste zapoceli proces registracije! Aktivacioni email vam je poslat na odabranu email adresu. Aktivirajte nalog ukoliko zelite da zavrSite registraciju.'
 		];
 
 	
@@ -252,12 +252,12 @@ else if (isset($_POST['connection']) || !empty($_POST['connection'])){
 	if($DB->query("SELECT * FROM korisnik WHERE username=?",array('milorad'))){
 		$niz=[
 		'parametar' => 'konekcijaUspesna',
-		'info' => 'Test konekcija prosla uspesno'
+		'info' => 'Test konekcija proSla uspeSno'
 		];
 	}else{
 		$niz=[
 		'parametar' => 'konekcijaNeuspesna',
-		'info' => 'Test konekcija prosla neuspesno'
+		'info' => 'Test konekcija proSla neuspeSno'
 		];
 	}
 	echo json_encode($niz);
@@ -372,7 +372,7 @@ else {
 
 function sendMail($korisnik,$hash,$mail,$naslov,$uslov){
 	
-	$msg = "<div><h1 style='width:100%; text-align:center;'> Aktivacija naloga za Blazing Sun Bingo</h1><p>Postovani <b>". $korisnik ."</b> uspesno ste predali prijavu za registraciju na Blazing Sun Bingo.</p><p>Ukoliko i dalje zelite da aktivirate vas nalog pritisnite dugme 'Aktiviraj' <a style='border:2px solid black; padding:8px; font-weight:900;' href='https://blazingsun.space?aktivirajNalog=". $hash ."' target='_blank'> Aktiviraj nalog</a></p><p>Nakon aktivacije naloga bicete redirektovani na Blazing Sun Bingo i kao poklon dobicete 100 000 kredita.<p><p> Srecno</p></div>";
+	$msg = "<div><h1 style='width:100%; text-align:center;'> Aktivacija naloga za Blazing Sun Bingo</h1><p>PoStovani <b>". $korisnik ."</b> uspeSno ste predali prijavu za registraciju na Blazing Sun Bingo.</p><p>Ukoliko i dalje zelite da aktivirate vaS nalog pritisnite dugme 'Aktiviraj' <a style='border:2px solid black; padding:8px; font-weight:900;' href='https://blazingsun.space?aktivirajNalog=". $hash ."' target='_blank'> Aktiviraj nalog</a></p><p>Nakon aktivacije naloga bicete redirektovani na Blazing Sun Bingo i kao poklon dobicete 100 000 kredita.<p><p> Srecno</p></div>";
 
 
 $msg = wordwrap($msg,2000);
@@ -390,7 +390,7 @@ $success= mail($to, $subject, $message, $headers);
 if (!$success) {
    $niz=[
 		'parametar' => 'Mail nije poslat',
-		'info' => 'Slanje maila neuspesno. Molim vas pokusajte ponovo.'
+		'info' => 'Slanje maila neuspeSno. Molim vas pokuSajte ponovo.'
 		];
 }
 else{
@@ -398,7 +398,7 @@ else{
 	
 	$niz=[
 		'parametar' => 'Mail je poslat',
-		'info' => 'Slanje maila uspesno.'
+		'info' => 'Slanje maila uspeSno.'
 		];
 	
 	
