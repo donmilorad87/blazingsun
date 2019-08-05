@@ -2124,7 +2124,7 @@ posaljiServeru(pokazivac, prvi, drugi, treci, cetvrti){
 
 let http = new XMLHttpRequest();
 let params;
-let url = 'ajax.php';
+let url = 'controller.php';sss
 if(pokazivac === 'reg'){
  params = 'pokazivacReg=' + document.getElementById('pokazivacReg').value + '&' + 'usernameReg=' + document.getElementById('usernameReg').value  + '&' + 'email=' + document.getElementById('email').value + '&' + 'passwordReg=' + document.getElementById('passwordReg').value;
 }
