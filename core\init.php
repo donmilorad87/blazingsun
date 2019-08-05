@@ -10,4 +10,4 @@ for($j=0;$j<sizeof($arr);$j++){
 require_once(__DIR__ .'/classes/'.$arr[$j]);
 
 	}
-require_once(__DIR__ .'/config/configs.php');microtime
+require_once(__DIR__ .'/config/configs.php');
