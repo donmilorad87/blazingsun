@@ -205,7 +205,7 @@ document.getElementById('section1').style.pointerEvents='all';
 		uu[i].style.pointerEvents='none';
 		yy[i].style.pointerEvents='none';
 	}
-		
+
 
 
 let button = document.getElementById("mainButton");
@@ -221,14 +221,14 @@ console.log(this._iy1);
 			xsym.setAttribute("class", "xsym");
 			xsym.setAttribute("id", "xsym");
 			xsym.setAttribute("onclick", "bingo.instance.izbrisiTiket(this)");
-			xsym.innerHTML = 'â˜“';
+			xsym.innerHTML = 'Izbrisi Tiket';
 			xsym.style.pointerEvents='none';
 			
 		let esym = document.createElement("span");
 			esym.setAttribute("class", "esym");
 			esym.setAttribute("id", "esym");
 			esym.setAttribute("onclick", "bingo.instance.editujTiket(this)");
-			esym.innerHTML = 'âœŽ';
+			esym.innerHTML = 'Edit';
 			esym.style.pointerEvents='none';		
 		
 		
@@ -348,7 +348,7 @@ var rand = rande;
 							 }, 2000);	
 		
 		
-			
+			ss
 				}
 			novaIgra.innerHTML = '<div style="width:100%; float:left; height:84px; line-height:84px;"> Izvlacenje broj: <span class="circle" style="background:green; float:right;">' + (i+1) + '</span></div>';
 	
@@ -358,7 +358,7 @@ var rand = rande;
 	
 
 
-	
+
 		
 
 
@@ -1088,7 +1088,7 @@ napraviGlavniSablon(){
 napuniFooter(){
 	  	let footer = document.getElementById('footer');	
 	let footerContent= document.createElement('p');
-		footerContent.innerHTML='Blazing Sun 2019. Sva prava zadrzana.';
+		footerContent.innerHTML='Blazing Sun 2019. Sva prava zadrÅ¾ana.';
 
 	footer.appendChild(footerContent);
   }
