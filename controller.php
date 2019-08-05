@@ -19,7 +19,7 @@ for ($i = 0; $i < 12; $i++) {
 
 array_push($arr3,$miler);
 	
-}ssssss
+}
 
 
 
