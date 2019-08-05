@@ -348,7 +348,7 @@ var rand = rande;
 							 }, 2000);	
 		
 		
-			ss
+
 				}
 			novaIgra.innerHTML = '<div style="width:100%; float:left; height:84px; line-height:84px;"> Izvlacenje broj: <span class="circle" style="background:green; float:right;">' + (i+1) + '</span></div>';
 	
