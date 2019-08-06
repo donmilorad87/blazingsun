@@ -2537,7 +2537,7 @@ const user = {};
 user.instance = new UserController('gost',0,'ne','naslovna','01234567899876543210','https://blazingsun.space/naslovna','Naslovna | Blazing Sun');
 
 
-console.log('test ssssss')
+console.log('test ssssss12')
 
 
 
