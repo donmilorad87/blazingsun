@@ -12,7 +12,7 @@
 }
 :root {
         --b: rgba(2, 25, 135,0.2);
-		--z: 12px solid rgba(22, 25, 25,0.1);
+		--z: 1px solid rgba(222, 25, 25,0.7);
 		--g: red;
     }
 body { box-sizing: border-box; float: left; font-family:'Roboto'}
