@@ -22,6 +22,7 @@ border:var(--z);
 width:100%; 
 
 }
+#assideL{background:pink}
 #loadingCanvas{display:none;    height: 85px;}
 .assideRLogOut{ 
 text-align: center;
