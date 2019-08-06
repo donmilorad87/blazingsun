@@ -13,14 +13,14 @@
 :root {
         --b: rgba(2, 25, 135,0.2);
 		--z: 2px solid rgba(22, 25, 25,0.5);
-		--g: background:red;
+		--g: red;
     }
 body { box-sizing: border-box; float: left; font-family:'Roboto'}
 div { box-sizing: border-box; float: left;}
 .commField{
 border:var(--z);
 width:100%; 
-var(--g);
+background:var(--g);
 }
 #loadingCanvas{display:none;    height: 85px;}
 .assideRLogOut{ 
