@@ -20,7 +20,7 @@ div { box-sizing: border-box; float: left;}
 .commField{
 border:var(--z);
 width:100%; 
-background:var(--g);
+
 }
 #loadingCanvas{display:none;    height: 85px;}
 .assideRLogOut{ 
