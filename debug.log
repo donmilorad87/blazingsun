@@ -66,3 +66,11 @@
 [0806/030339.346:ERROR:exception_snapshot_win.cc(98)] thread ID 16400 not found in process
 [0806/031136.571:ERROR:process_reader_win.cc(123)] NtOpenThread: {Access Denied} A process has requested access to an object, but has not been granted those access rights. (0xc0000022)
 [0806/031136.574:ERROR:exception_snapshot_win.cc(98)] thread ID 12068 not found in process
+[0806/031214.643:ERROR:process_reader_win.cc(123)] NtOpenThread: {Access Denied} A process has requested access to an object, but has not been granted those access rights. (0xc0000022)
+[0806/031214.645:ERROR:exception_snapshot_win.cc(98)] thread ID 7028 not found in process
+[0806/035318.539:ERROR:process_reader_win.cc(123)] NtOpenThread: {Access Denied} A process has requested access to an object, but has not been granted those access rights. (0xc0000022)
+[0806/035318.540:ERROR:exception_snapshot_win.cc(98)] thread ID 8332 not found in process
+[0806/035603.298:ERROR:process_reader_win.cc(123)] NtOpenThread: {Access Denied} A process has requested access to an object, but has not been granted those access rights. (0xc0000022)
+[0806/035603.299:ERROR:exception_snapshot_win.cc(98)] thread ID 13364 not found in process
+[0806/035759.378:ERROR:process_reader_win.cc(123)] NtOpenThread: {Access Denied} A process has requested access to an object, but has not been granted those access rights. (0xc0000022)
+[0806/035759.380:ERROR:exception_snapshot_win.cc(98)] thread ID 16004 not found in process
